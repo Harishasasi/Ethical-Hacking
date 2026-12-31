@@ -1,0 +1,14 @@
+# 1. RM COMMAND - Remove a File
+touch sample.txt
+ls
+rm sample.txt
+ls
+
+# 2. USERS COMMAND - Display Logged-in Users
+users
+
+# 3. TREE COMMAND - Display Directory Structure
+mkdir -p College/Assignments
+touch College/notes.txt
+touch College/Assignments/task1.txt
+tree
